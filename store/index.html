@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maisha Tech — Gadgets, Beauty &amp; Gift Ideas</title>
+<meta name="description" content="Maisha Tech curates tech gadgets, beauty finds and gift ideas that are actually worth it. Honest guides, no hype.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#5b6b83; --bg:#ffffff; --soft:#f4f6fb;
+    --line:#e5eaf3; --brand:#6d28d9; --brand2:#2563eb; --accent:#f59e0b;
+    --radius:16px; --shadow:0 10px 30px rgba(15,23,42,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .logo{font-size:1.3rem;font-weight:800;letter-spacing:-.02em}
+  .logo span{background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  nav{display:none;gap:26px;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+  .head-cta{background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-weight:600;font-size:.9rem;white-space:nowrap}
+  .head-cta:hover{background:var(--brand)}
+  @media(min-width:760px){nav{display:flex}}
+
+  /* Hero */
+  .hero{background:linear-gradient(135deg,#1e1b4b 0%,#4c1d95 45%,#1d4ed8 100%);color:#fff}
+  .hero-in{padding:64px 0 72px;text-align:center}
+  .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  .hero h1{font-size:2.1rem;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:20px auto 14px;max-width:720px}
+  .hero p{color:#dbe4ff;max-width:560px;margin:0 auto 28px;font-size:1.05rem}
+  .btn{display:inline-block;background:var(--accent);color:#1f2937;font-weight:700;padding:14px 28px;border-radius:999px;font-size:1rem;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .btn:hover{transform:translateY(-1px)}
+  @media(min-width:760px){.hero h1{font-size:3rem}}
+
+  /* Sections */
+  section{padding:56px 0}
+  .sec-head{text-align:center;margin-bottom:30px}
+  .sec-head h2{font-size:1.7rem;font-weight:800;letter-spacing:-.02em}
+  .sec-head p{color:var(--muted);margin-top:6px}
+
+  /* Category tiles */
+  .cats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(min-width:760px){.cats{grid-template-columns:repeat(3,1fr)}}
+  .cat{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff;display:flex;align-items:center;gap:14px;transition:.2s}
+  .cat:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+  .cat .ic{width:52px;height:52px;flex:0 0 52px;border-radius:14px;display:grid;place-items:center;color:#fff}
+  .cat h3{font-size:1rem;font-weight:700}
+  .cat p{font-size:.85rem;color:var(--muted)}
+
+  /* Products */
+  .grid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:560px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+  .card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:.2s}
+  .card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .art{height:150px;display:grid;place-items:center;color:#fff}
+  .art svg{width:64px;height:64px;opacity:.95}
+  .card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .tag{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--soft);color:var(--brand);padding:4px 10px;border-radius:999px}
+  .card h3{font-size:1.02rem;font-weight:700;line-height:1.3}
+  .card p{font-size:.9rem;color:var(--muted);flex:1}
+  .view{margin-top:6px;text-align:center;background:var(--ink);color:#fff;font-weight:600;font-size:.9rem;padding:10px;border-radius:10px}
+  .view:hover{background:var(--brand)}
+
+  /* Why strip */
+  .why{background:var(--soft)}
+  .why-grid{display:grid;grid-template-columns:1fr;gap:16px}
+  @media(min-width:760px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+  .why-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center}
+  .why-item .ic{width:48px;height:48px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;color:#fff}
+  .why-item h3{font-size:1rem;font-weight:700;margin-bottom:4px}
+  .why-item p{font-size:.9rem;color:var(--muted)}
+
+  /* Footer */
+  footer{background:#0b1220;color:#cbd5e1;padding:52px 0 30px}
+  .news{text-align:center;max-width:520px;margin:0 auto 36px}
+  .news h2{color:#fff;font-size:1.5rem;font-weight:800;margin-bottom:8px}
+  .news p{font-size:.95rem;margin-bottom:18px}
+  .news form{display:flex;gap:8px}
+  .news input{flex:1;padding:12px 16px;border-radius:999px;border:1px solid #26314d;background:#111a2e;color:#fff;font-size:.95rem;min-width:0}
+  .news button{background:var(--accent);border:0;color:#1f2937;font-weight:700;padding:12px 20px;border-radius:999px;cursor:pointer;white-space:nowrap}
+  .foot-links{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;font-size:.9rem;margin-bottom:22px}
+  .foot-links a:hover{color:#fff}
+  .legal{border-top:1px solid #1e293b;padding-top:18px;text-align:center;font-size:.82rem;color:#8fa1bd}
+  .legal p + p{margin-top:6px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#">Maisha <span>Tech</span></a>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#categories">Tech Gadgets</a>
+      <a href="#products">Beauty</a>
+      <a href="#products">Gifts</a>
+      <a href="https://maishatechfinds.blogspot.com/">Blog</a>
+    </nav>
+    <a class="head-cta" href="https://maishatechfinds.blogspot.com/">Read the Guides</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-in">
+    <span class="badge">Honest picks · Updated for 2026</span>
+    <h1>Gadgets, Beauty &amp; Gift Ideas That Are Actually Worth It</h1>
+    <p>We read the specs, compare the options and publish plain-English buying guides — so you can skip the hype and buy with confidence.</p>
+    <a class="btn" href="https://maishatechfinds.blogspot.com/">Browse the Buying Guides</a>
+  </div>
+</div>
+
+<section id="categories">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Shop by Category</h2>
+      <p>Start with a category, then read the full guide before you buy.</p>
+    </div>
+    <div class="cats">
+      <a class="cat" href="https://maishatechfinds.blogspot.com/">
+        <div class="ic" style="background:linear-gradient(135deg,#6d28d9,#2563eb)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+        <div><h3>Tech Gadgets</h3><p>Phones, audio &amp; everyday tech</p></div>
+      </a>
+      <a class="cat" href="https://maishatechfinds.blogspot.com/">
+        <div class="ic" style="background:linear-gradient(135deg,#0891b2,#2563eb)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><circle cx="12" cy="14" r="2.4"/></svg></div>
+        <div><h3>Smart Home</h3><p>Speakers, lights &amp; home helpers</p></div>
+      </a>
+      <a class="cat" href="https://maishatechfinds.blogspot.com/">
+        <div class="ic" style="background:linear-gradient(135deg,#db2777,#f59e0b)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3.5-8-6.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3.5C20 14.4 16 17.5 12 21z"/></svg></div>
+        <div><h3>Beauty &amp; Skincare</h3><p>Routines that actually work</p></div>
+      </a>
+      <a class="cat" href="https://maishatechfinds.blogspot.com/">
+        <div class="ic" style="background:linear-gradient(135deg,#e11d48,#db2777)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v4H9z"/><path d="M10 7h4v14h-4z"/><path d="M10 12h4"/></svg></div>
+        <div><h3>Makeup</h3><p>Everyday essentials &amp; favourites</p></div>
+      </a>
+      <a class="cat" href="https://maishatechfinds.blogspot.com/">
+        <div class="ic" style="background:linear-gradient(135deg,#f59e0b,#ef4444)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9"/><path d="M12 8v13"/><path d="M12 8s-4.5.2-4.5-2.2C7.5 3.6 12 3.8 12 8zM12 8s4.5.2 4.5-2.2C16.5 3.6 12 3.8 12 8z"/></svg></div>
+        <div><h3>Gift Ideas</h3><p>For her, for him, for anyone</p></div>
+      </a>
+      <a class="cat" href="https://maishatechfinds.blogspot.com/">
+        <div class="ic" style="background:linear-gradient(135deg,#059669,#0891b2)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M8 3v18"/><path d="M18 3c-1.7 1-2.5 3-2.5 5.5 0 2 .8 3.5 2.5 3.5v9"/></svg></div>
+        <div><h3>Kitchen Gadgets</h3><p>Tools that save real time</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Featured Finds</h2>
+      <p>Twelve reader favourites from our published guides. Tap a guide for the full breakdown.</p>
+    </div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#6d28d9,#2563eb)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Oura Ring 4</h3><p>Sleep, readiness and recovery tracking in a ring you forget you're wearing.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#2563eb,#06b6d4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v4a3 3 0 0 0 6 0v-1"/><path d="M7 10a3 3 0 0 1 6 0"/><path d="M17 9v3a3 3 0 0 0 3 3h0a2 2 0 0 0 2-2V9a2 2 0 1 0-4 0z" transform="translate(-3 1) scale(.9)"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Apple AirPods Pro 3</h3><p>Silence the world, then hear every detail — Apple's best noise cancelling yet.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#f59e0b,#ef4444)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Kindle Colorsoft</h3><p>Your whole library in colour — covers, comics and highlights that pop.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#0891b2,#2563eb)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="3"/><circle cx="12" cy="14" r="3"/><path d="M12 6h.01M12 20h.01"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>JBL Flip 7</h3><p>Room-filling sound from a bottle-sized speaker that shrugs off splashes.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#db2777,#6d28d9)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3"/><path d="M7 21c1-2 5-2 6 0"/><path d="M17 4c1.5 1 2.5 2.5 2.5 4.5"/></svg></div>
+        <div class="card-body"><span class="tag">Beauty</span><h3>Shark FlexStyle</h3><p>Salon-style blowouts at home — dries and styles in one step, no extreme heat.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#dc2626,#f59e0b)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h4l1 2h2l1-2h4a4 4 0 0 1 4 4.9c0 2-1.6 3.1-3.1 2.3L16 14H8l-1.9 2.2C4.6 17 3 15.9 3 13.9A4 4 0 0 1 6 9z"/><path d="M7.5 12h.01M16.5 12h.01"/></svg></div>
+        <div class="card-body"><span class="tag">Gift Ideas</span><h3>Nintendo Switch OLED</h3><p>A bigger, brighter screen for the games everyone already loves.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#0f172a,#475569)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="10" height="12" rx="3"/><path d="M10 6V3.5M14 6V3.5M10 20.5V18M14 20.5V18"/><path d="M10.5 10.5h3M12 10.5V13l1.5 1"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Apple Watch Ultra</h3><p>Built for trails, dives and long weekends — the toughest Apple Watch yet.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#1e293b,#2563eb)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="14" width="4.5" height="7" rx="2"/><rect x="17" y="14" width="4.5" height="7" rx="2"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Sony WH-1000XM4</h3><p>Flagship comfort and quiet — still one of the best travel headphones around.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#059669,#06b6d4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21M8.5 21h7"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>DJI Mic Mini</h3><p>Clip-on wireless audio that makes any video sound instantly professional.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#b45309,#f59e0b)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 5.5c0-1 .8-1 .8-2M12 5.5c0-1 .8-1 .8-2"/></svg></div>
+        <div class="card-body"><span class="tag">Smart Home</span><h3>Ember Mug 2</h3><p>Your coffee stays at the perfect temperature from first sip to last.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#db2777,#f472b6)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></div>
+        <div class="card-body"><span class="tag">Beauty &amp; Skincare</span><h3>Laneige Lip Sleeping Mask</h3><p>Wake up to soft, smooth lips — the overnight mask everyone keeps rebuying.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#7c3aed,#db2777)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 4.6L18 9.2l-4.3 1.6L12 15.4l-1.7-4.6L6 9.2l4.3-1.6L12 3z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/></svg></div>
+        <div class="card-body"><span class="tag">Beauty &amp; Skincare</span><h3>Summer Fridays Jet Lag Mask</h3><p>A hydration reset for tired, travel-worn skin — one mask, instant glow.</p><a class="view" href="https://maishatechfinds.blogspot.com/">View Guide</a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Why Shop With Us</h2>
+      <p>Guides first, shopping second.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="ic" style="background:linear-gradient(135deg,#6d28d9,#2563eb)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Researched, Not Random</h3>
+        <p>Every pick is compared against alternatives before it earns a guide.</p>
+      </div>
+      <div class="why-item">
+        <div class="ic" style="background:linear-gradient(135deg,#059669,#06b6d4)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></div>
+        <h3>Honest &amp; Independent</h3>
+        <p>We say who each product is — and isn't — right for. No paid placements.</p>
+      </div>
+      <div class="why-item">
+        <div class="ic" style="background:linear-gradient(135deg,#f59e0b,#ef4444)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Updated for 2026</h3>
+        <p>Guides are refreshed as new models land, so advice never goes stale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="news">
+      <h2>Get the Best Finds First</h2>
+      <p>One short email when a new guide drops — the week's best gadgets, beauty picks and gift ideas. No spam, ever.</p>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='You\'re in! ✓';">
+        <input type="email" required placeholder="Your email address" aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="foot-links">
+      <a href="#">Home</a>
+      <a href="#categories">Tech Gadgets</a>
+      <a href="#products">Beauty</a>
+      <a href="#products">Gifts</a>
+      <a href="https://maishatechfinds.blogspot.com/">Blog</a>
+    </div>
+    <div class="legal">
+      <p>As an Amazon Associate we earn from qualifying purchases.</p>
+      <p>© 2026 Maisha Tech. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
