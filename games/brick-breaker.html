@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4673254412872441" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Breaker Game Online Free — Classic Arcade Game — Maisha Tech Games</title>
+<meta name="description" content="Play brick breaker online free. Bounce the ball with the paddle and break all the bricks. Classic arcade game, works on mobile, no download.">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/profile.svg">
+<style>
+.game-box{background:#fff;border:1px solid #e3ddd2;border-radius:12px;padding:16px;margin:16px 0;text-align:center}
+.game-box canvas{max-width:100%;height:auto;background:#101820;border-radius:8px;touch-action:none}
+.btn{background:#1f2a37;color:#f5c518;border:0;border-radius:8px;padding:10px 22px;font-size:16px;font-weight:700;cursor:pointer;margin:6px}
+.btn:hover{background:#0b5cad;color:#fff}
+.score{font-size:18px;font-weight:700;margin:8px 0}
+.pad{display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;margin:10px auto}
+.pad button{height:52px;font-size:20px;border-radius:8px;border:1px solid #ccc;background:#faf8f4;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:420px;margin:12px auto}
+.card{aspect-ratio:1;font-size:30px;border-radius:10px;border:2px solid #1f2a37;background:#1f2a37;color:#1f2a37;cursor:pointer}
+.card.open{background:#fdf3c4;color:#222}
+.card.done{background:#c8e6c9;color:#222;cursor:default}
+#typeText{font-size:19px;line-height:1.7;text-align:left;background:#faf8f4;padding:14px;border-radius:8px}
+#typeInput{width:100%;font-size:17px;padding:12px;border-radius:8px;border:1px solid #ccc;margin-top:10px}
+#reactBox{height:240px;border-radius:12px;background:#c62828;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;cursor:pointer;user-select:none;padding:16px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 16px;font-size:16px;border-radius:8px;border:1px solid #ccc;background:#faf8f4;cursor:pointer}
+.opt.right{background:#c8e6c9}.opt.wrong{background:#ffcdd2}
+.ad-slot{margin:14px auto;text-align:center;overflow:hidden;max-width:100%}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Maisha Tech</a>
+    <p class="tagline">Honest guides to tech gadgets, beauty finds and gift ideas that are actually worth your money</p>
+    <nav class="main-nav">
+          <a href="../index.html">Home</a>
+          <a href="index.html">Free Games</a>
+          <a href="../store/">Gadget Store</a>
+          <a href="../beauty/">Beauty Store</a>
+          <a href="../courses/">Free Courses</a>
+          <a href="../about.html">About</a>
+          <a href="../contact.html">Contact</a>
+          <a href="../privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+<div class="ad-slot" data-ad-slot="1" data-ad-network="adsterra" data-ad-format="728x90"><script type="text/javascript">atOptions = {'key' : 'dac59d6a133fa131ffe8632c1c0eb127','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script><script type="text/javascript" src="https://bauval.org/22/dac59d6a133fa131ffe8632c1c0eb127/invoke.js"></script></div>
+<main class="wrap">
+<p><a class="back-link" href="index.html">&larr; All free games</a></p>
+<h1>Brick Breaker Game Online Free</h1>
+<p>The classic arcade brick breaker, free in your browser. Bounce the ball off your paddle, smash every brick, and do not let the ball fall — you have 3 lives.</p>
+<div class="ad-slot" data-ad-slot="2" data-ad-network="adsterra" data-ad-format="native"><script async data-cfasync="false" src="https://bauval.org/21/e698b6b989f00b804b61f57cdfcc925"></script><div id="container-e698b6b989f00b804b61f57cdfcc925"></div></div>
+<div class="game-box">
+<div class="score">Score: <span id="sc">0</span> · Lives: <span id="lv">3</span></div>
+<canvas id="cv" width="400" height="440"></canvas>
+<div><button class="btn" id="start">Start Game</button></div>
+<p id="msg">Move the paddle with mouse, touch, or arrow keys.</p>
+</div>
+<script>
+(function(){var cv=document.getElementById('cv'),x=cv.getContext('2d');
+var paddle,ball,bricks,score,lives,run=false,keys={};
+var COLS=8,ROWS=5,BW=46,BH=16;
+function build(){bricks=[];var cols=['#e53935','#fb8c00','#fdd835','#43a047','#1e88e5'];
+for(var r=0;r<ROWS;r++)for(var c=0;c<COLS;c++)
+bricks.push({x:8+c*(BW+2),y:40+r*(BH+4),alive:true,col:cols[r]});}
+function resetBall(){ball={x:200,y:380,vx:2.4,vy:-3.2,r:7};}
+function draw(){x.fillStyle='#101820';x.fillRect(0,0,400,440);
+bricks.forEach(function(b){if(b.alive){x.fillStyle=b.col;x.fillRect(b.x,b.y,BW,BH);}});
+x.fillStyle='#f5c518';x.fillRect(paddle.x,416,paddle.w,12);
+x.fillStyle='#fff';x.beginPath();x.arc(ball.x,ball.y,ball.r,0,7);x.fill();}
+function step(){if(!run)return;
+if(keys.left)paddle.x-=6;if(keys.right)paddle.x+=6;
+paddle.x=Math.max(0,Math.min(400-paddle.w,paddle.x));
+ball.x+=ball.vx;ball.y+=ball.vy;
+if(ball.x<ball.r||ball.x>400-ball.r)ball.vx*=-1;
+if(ball.y<ball.r)ball.vy*=-1;
+if(ball.y+ball.r>=416&&ball.y<428&&ball.x>=paddle.x&&ball.x<=paddle.x+paddle.w){
+ball.vy=-Math.abs(ball.vy);ball.vx=((ball.x-(paddle.x+paddle.w/2))/(paddle.w/2))*3.4;}
+bricks.forEach(function(b){if(b.alive&&ball.x>b.x&&ball.x<b.x+BW&&ball.y>b.y&&ball.y<b.y+BH){
+b.alive=false;ball.vy*=-1;score+=10;document.getElementById('sc').textContent=score;}});
+if(bricks.every(function(b){return !b.alive;})){run=false;
+document.getElementById('msg').textContent='You win! Score '+score+'. Press Start to play again.';draw();return;}
+if(ball.y>440){lives--;document.getElementById('lv').textContent=lives;
+if(lives<=0){run=false;document.getElementById('msg').textContent='Game over! Score '+score+'. Press Start to play again.';}
+else resetBall();}
+draw();if(run)requestAnimationFrame(step);}
+function start(){paddle={x:160,w:80};score=0;lives=3;
+document.getElementById('sc').textContent=0;document.getElementById('lv').textContent=3;
+build();resetBall();run=true;document.getElementById('msg').textContent='Break all the bricks!';
+requestAnimationFrame(step);}
+document.getElementById('start').onclick=start;
+function move(clientX){var r=cv.getBoundingClientRect();
+paddle.x=(clientX-r.left)*(400/r.width)-paddle.w/2;
+paddle.x=Math.max(0,Math.min(400-paddle.w,paddle.x));if(!run)draw();}
+cv.addEventListener('mousemove',function(e){move(e.clientX);});
+cv.addEventListener('touchmove',function(e){move(e.touches[0].clientX);e.preventDefault();},{passive:false});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')keys.left=true;if(e.key==='ArrowRight')keys.right=true;});
+document.addEventListener('keyup',function(e){if(e.key==='ArrowLeft')keys.left=false;if(e.key==='ArrowRight')keys.right=false;});
+paddle={x:160,w:80};build();resetBall();draw();})();
+</script>
+<div class="ad-slot" data-ad-slot="3" data-ad-network="adsterra" data-ad-format="300x250"><script type="text/javascript">atOptions = {'key' : 'b9d5a3a3d9ea530658f1f293621fa8c1','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script type="text/javascript" src="https://bauval.org/22/b9d5a3a3d9ea530658f1f293621fa8c1/invoke.js"></script></div>
+<h2>How to play</h2>
+<p>Press <strong>Start Game</strong>. Move the paddle with your <strong>mouse</strong>, <strong>finger</strong>, or the <strong>left/right arrow keys</strong>. Hit the ball with the edge of the paddle to angle your shots. Each brick is worth 10 points. Clear all bricks to win.</p>
+<h2>More free games</h2><ul><li><a href="snake.html">Snake Game Online Free</a></li><li><a href="memory-match.html">Memory Match Game Online Free</a></li><li><a href="typing-speed-test.html">Typing Speed Test Online Free</a></li><li><a href="reaction-time-test.html">Reaction Time Test Online Free</a></li><li><a href="general-knowledge-quiz.html">General Knowledge Quiz Online Free</a></li></ul>
+<p>Also visit our <a href="https://maishatechfinds.blogspot.com/" rel="noopener">Maisha Tech blog</a>, <a href="../store/">Gadget Store</a>, <a href="../beauty/">Beauty Store</a> and <a href="../courses/">Free Courses</a>.</p>
+<div class="ad-slot" data-ad-slot="4" data-ad-network="adsterra" data-ad-format="native"><script type="text/javascript">atOptions = {'key' : 'dac59d6a133fa131ffe8632c1c0eb127','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script><script type="text/javascript" src="https://bauval.org/22/dac59d6a133fa131ffe8632c1c0eb127/invoke.js"></script></div>
+<aside class="ad-slot" data-ad-slot="5" data-ad-network="adsterra" data-ad-format="300x250-sidebar"><script type="text/javascript">atOptions = {'key' : 'b9d5a3a3d9ea530658f1f293621fa8c1','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script type="text/javascript" src="https://bauval.org/22/b9d5a3a3d9ea530658f1f293621fa8c1/invoke.js"></script></aside>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclosure">#ad · As an Amazon Associate I earn from qualifying purchases.</p>
+    <p>Find us on Pinterest: <a href="https://www.pinterest.com/maishatech/" rel="noopener">@maishatech</a></p>
+    <p>Also read us on our main blog: <a href="https://maishatechfinds.blogspot.com/" rel="noopener">Maisha Tech on Blogger</a></p>
+    <p>&copy; 2026 Maisha Tech</p>
+  </div>
+</footer>
+<div class="ad-slot" data-ad-slot="0" data-ad-network="adsterra" data-ad-format="social-bar"><script data-cfasync="false" src="https://bauval.org/14/16f58589a16a933b02bfa9485dc0151f"></script></div>
+</body>
+</html>
