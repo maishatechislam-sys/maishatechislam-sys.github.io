@@ -44,3 +44,6 @@ a:hover { text-decoration: underline; }
   h1 { font-size: 25px; }
   .brand { font-size: 26px; }
 }
+
+/* Read-more ad label — small "Advertisement" caption above the in-post Native ad */
+.ad-label{font-size:11px;color:#888;text-align:center;margin:0 0 4px;text-transform:uppercase;letter-spacing:.08em}
