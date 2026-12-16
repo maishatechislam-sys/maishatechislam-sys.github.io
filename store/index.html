@@ -95,6 +95,13 @@
   .foot-links a:hover{color:#fff}
   .legal{border-top:1px solid #1e293b;padding-top:18px;text-align:center;font-size:.82rem;color:#8fa1bd}
   .legal p + p{margin-top:6px}
+
+  /* Theme v2 mobile safety (2026-12-16): media never forces horizontal scroll; tap targets stay usable */
+  img, video, iframe { max-width: 100%; height: auto; }
+  body { overflow-x: hidden; }
+  @media (max-width: 600px) {
+    nav a, .main-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  }
 </style>
 <link rel="icon" type="image/svg+xml" href="../assets/profile.svg">
 </head>
@@ -258,6 +265,39 @@
       <p>Reader favourites from our published guides. Tap a guide for the full breakdown.</p>
     </div>
     <div class="grid">
+
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#2563eb,#06b6d4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>JBL Charge 5</h3><p>Deep bass, IP67 waterproofing and 20 hours of play in a backpack-sized speaker.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-bluetooth-speakers-for-outdoor-use.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#7c3aed,#db2777)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Ultimate Ears Wonderboom 3</h3><p>Pocket-sized 360-degree sound that floats — made for hikes and poolside afternoons.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-bluetooth-speakers-for-outdoor-use.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#0f766e,#06b6d4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Bose SoundLink Flex</h3><p>Clear, warm sound that adjusts to how the speaker sits — the refined outdoor pick.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-bluetooth-speakers-for-outdoor-use.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#b45309,#f59e0b)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Tech Gadgets</span><h3>Anker Soundcore Boom 2</h3><p>Serious bass and 24-hour battery for the price — the budget way to fill a backyard.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-bluetooth-speakers-for-outdoor-use.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#1d4ed8,#0ea5e9)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Home Office</span><h3>UPLIFT V2 Standing Desk</h3><p>Rock-steady dual-motor lift with memory presets — the premium desk to keep for a decade.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-standing-desks-for-home-offices-in.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#059669,#34d399)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Home Office</span><h3>FlexiSpot E7</h3><p>Strong dual-motor frame with cable tray included — most of the premium feel for less.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-standing-desks-for-home-offices-in.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Home Office</span><h3>Vari Electric Standing Desk</h3><p>Arrives mostly assembled and ready in minutes — the easiest great desk to own.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-standing-desks-for-home-offices-in.html">View Guide</a></div>
+      </article>
+      <article class="card">
+        <div class="art" style="background:linear-gradient(135deg,#dc2626,#f97316)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div class="card-body"><span class="tag">Home Office</span><h3>SHW Electric Height Adjustable Desk</h3><p>Smooth single-motor adjustment at the lowest price — the affordable first standing desk.</p><a class="view" href="https://maishatechfinds.blogspot.com/2026/12/best-standing-desks-for-home-offices-in.html">View Guide</a></div>
+      </article>
 
       <article class="card">
         <div class="art" style="background:linear-gradient(135deg,#2563eb,#06b6d4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>

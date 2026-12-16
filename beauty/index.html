@@ -172,6 +172,13 @@
     border-top:1px solid rgba(255,255,255,.18);margin-top:28px;padding-top:20px;
     font-size:.88rem;font-weight:300;color:#cdb4bd;text-align:center;
   }
+
+  /* Theme v2 mobile safety (2026-12-16): media never forces horizontal scroll; tap targets stay usable */
+  img, video, iframe { max-width: 100%; height: auto; }
+  body { overflow-x: hidden; }
+  @media (max-width: 600px) {
+    nav a, .main-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  }
 </style>
 <link rel="icon" type="image/svg+xml" href="../assets/profile.svg">
 </head>
@@ -287,6 +294,37 @@
       <div class="rule"></div>
     </div>
     <div class="grid">
+
+      <article class="card">
+        <div class="card-art a-1"><span class="tag">Skincare</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.4 6 10.2A6 6 0 0 1 6 13.2C6 10.4 8.5 7.2 12 3z"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>La Roche-Posay Toleriane Purifying Foaming Cleanser</h3>
+          <p>Fragrance-free deep clean that stays kind to sensitive, oily skin.</p>
+          <a class="btn" href="https://maishatechfinds.blogspot.com/2026/12/best-face-washes-for-oily-skin-in-2026.html">View Guide</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-art a-2"><span class="tag">Skincare</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.4 6 10.2A6 6 0 0 1 6 13.2C6 10.4 8.5 7.2 12 3z"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>Neutrogena Oil-Free Acne Wash</h3>
+          <p>Salicylic acid formula that clears clogged pores and keeps shine down.</p>
+          <a class="btn" href="https://maishatechfinds.blogspot.com/2026/12/best-face-washes-for-oily-skin-in-2026.html">View Guide</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-art a-3"><span class="tag">Skincare</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.2 6 7.4 6 10.2A6 6 0 0 1 6 13.2C6 10.4 8.5 7.2 12 3z"/></svg>
+        </div>
+        <div class="card-body">
+          <h3>Cetaphil Pro Oil Removing Foam Wash</h3>
+          <p>Light foam that lifts away excess oil without fragrance or harsh detergents.</p>
+          <a class="btn" href="https://maishatechfinds.blogspot.com/2026/12/best-face-washes-for-oily-skin-in-2026.html">View Guide</a>
+        </div>
+      </article>
 
       <article class="card">
         <div class="art" style="background:linear-gradient(135deg,#db2777,#f472b6)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
