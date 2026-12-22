@@ -9,7 +9,7 @@
 <title>Free Courses Directory | Maisha Tech</title>
 <meta name="description" content="A hand-picked directory of genuinely free courses from official platforms — motion design, graphic design, video editing, programming, marketing, AI and design tools.">
 <link rel="stylesheet" href="../style.css">
-<link rel="icon" type="image/svg+xml" href="../assets/profile.svg">
+<link rel="icon" type="image/jpeg" href="../assets/profile-courses.jpg">
 <style>
   .course-grid { list-style: none; padding: 0; margin: 0 0 10px; }
   .course-grid li { background: #fff; border: 1px solid #e3ddd2; border-radius: 10px; padding: 18px 20px; margin-bottom: 16px; }
@@ -22,12 +22,19 @@
   .cat-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; padding: 0; list-style: none; }
   .cat-nav a { background: #fff; border: 1px solid #e3ddd2; border-radius: 20px; padding: 6px 14px; font-weight: 600; font-size: 14px; color: #1f2a37; text-decoration: none; }
   .cat-nav a:hover { border-color: #f5c518; background: #fdf3c4; }
+
+  /* Theme v2 mobile safety (2026-12-16): media never forces horizontal scroll; tap targets stay usable */
+  img, video, iframe { max-width: 100%; height: auto; }
+  body { overflow-x: hidden; }
+  @media (max-width: 600px) {
+    nav a, .main-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  }
 </style>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html"><img class="brand-avatar" src="../assets/profile.svg" alt="Maisha Tech" width="36" height="36" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:-10px;margin-right:8px">Maisha Tech | Gadgets, Beauty &amp; Gift Ideas</a>
+    <a class="brand" href="../index.html"><img class="brand-avatar" src="../assets/profile-courses.jpg" alt="Maisha Tech" width="36" height="36" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:-10px;margin-right:8px">Maisha Tech | Gadgets, Beauty &amp; Gift Ideas</a>
     <p class="tagline">Honest guides to tech gadgets, beauty finds and gift ideas that are actually worth your money</p>
     <nav class="main-nav">
           <a href="../index.html">Home</a>
